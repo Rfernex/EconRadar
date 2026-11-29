@@ -1,12 +1,12 @@
 {
  "version": 2,
- "generatedAt": "2026-11-13T15:59:41+00:00",
- "total": 1702,
+ "generatedAt": "2026-11-24T07:43:25+00:00",
+ "total": 1948,
  "shards": [
   {
    "year": "2026",
    "file": "papers-2026.json",
-   "count": 1621
+   "count": 1867
   },
   {
    "year": "2025",
@@ -15,6 +15,33 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-11-24T07:43:25+00:00",
+   "since": "2026-09-25",
+   "added": 100,
+   "upgraded": 0,
+   "byModel": 0,
+   "byRules": 100,
+   "failed": 0,
+   "deferred": 0,
+   "provider": "rules",
+   "pdfs": 63,
+   "journals": {
+    "nber": 55,
+    "jpe": 6,
+    "jpube": 4,
+    "restud": 6,
+    "qje": 2,
+    "ej": 5,
+    "jole": 8,
+    "jde": 4,
+    "jme": 6,
+    "jie": 2,
+    "jeea": 1,
+    "joe": 1
+   },
+   "seconds": 45
+  },
   {
    "at": "2026-11-13T15:59:41+00:00",
    "since": "2026-09-14",
@@ -175,5 +202,5 @@
    "seconds": 536
   }
  ],
- "waiting": 18939
+ "waiting": 18793
 }
