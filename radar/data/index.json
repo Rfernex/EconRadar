@@ -1,12 +1,12 @@
 {
  "version": 2,
  "generatedAt": "2026-11-24T07:43:25+00:00",
- "total": 1948,
+ "total": 2198,
  "shards": [
   {
    "year": "2026",
    "file": "papers-2026.json",
-   "count": 1867
+   "count": 2117
   },
   {
    "year": "2025",
@@ -202,5 +202,5 @@
    "seconds": 536
   }
  ],
- "waiting": 18793
+ "waiting": 18543
 }
